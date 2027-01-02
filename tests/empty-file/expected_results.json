@@ -1,1 +1,1 @@
-{"version":1,"status":"error","message":"<0074>:: Errors resolving the following references: 'leap' (tests/empty-file/t_empty-file.e:7) has not been declared."}
+{"features":{"tests":[]},"status":"error","message":"<0074>:: Errors resolving the following references: 'leap' (tests/empty-file/t_empty-file.e:7) has not been declared."}

@@ -1,1 +1,1 @@
-{"version":1,"status":"fail","message":"failed: year not divisible by 4 in common year, expected: FALSE but got: TRUE"}
+{"features":{"tests":[]},"status":"fail","message":"failed: year not divisible by 4 in common year, expected: FALSE but got: TRUE"}
