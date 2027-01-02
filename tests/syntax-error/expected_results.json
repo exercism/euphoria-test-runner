@@ -1,1 +1,1 @@
-{"version":1,"status":"error","message":"<0076>:: expected to see an assignment after 'publ1367A', such as =, +=, -=, *=, /= or &="}
+{"features":{"tests":[]},"status":"error","message":"<0076>:: expected to see an assignment after 'publ1367A', such as =, +=, -=, *=, /= or &="}

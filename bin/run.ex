@@ -144,7 +144,7 @@ procedure process(sequence slug, sequence soln_folder, sequence outp_folder)
     
     sequence JSON = {JSON_OBJECT, 
         {
-            {"version", {JSON_NUMBER, 1}}, 
+            {"features", {JSON_OBJECT, {{"tests", {JSON_ARRAY, {}}}}}},
             {"status", {JSON_STRING, status}}, 
             {"message", {JSON_STRING, message}}
         }
